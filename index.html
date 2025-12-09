@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#000000">
+    <title>Quick Capture</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div id="app" class="app">
+        <!-- Main capture surface -->
+        <div id="captureArea" class="capture-area">
+            <div class="status-indicator">
+                <div id="recordingDot" class="recording-dot"></div>
+                <div id="timer" class="timer">0:00</div>
+            </div>
+
+            <div class="instruction-text">
+                <p>Press and hold to record</p>
+            </div>
+        </div>
+
+        <!-- Recordings drawer -->
+        <div id="drawer" class="drawer">
+            <div class="drawer-handle"></div>
+            <div class="drawer-content">
+                <h2>Recordings</h2>
+                <div id="recordingsList" class="recordings-list">
+                    <!-- Recordings will be added here dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/storage.js"></script>
+    <script src="js/audio-recorder.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
